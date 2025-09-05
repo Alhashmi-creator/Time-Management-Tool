@@ -4,7 +4,7 @@ Welcome to the ultimate tool designed to streamline your tasks and manage your t
 
 ![Screenshot](./Screenshot%202024-07-19%20174610.png)
 
-## 🚀 SetUp
+## 🚀 Setup
 
 **Step 1: Clone the Repository**
 
