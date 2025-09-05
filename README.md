@@ -1,6 +1,6 @@
 # Time Management Assistant Tool
 
-Welcome to TMA - the ultimate tool designed to streamline your tasks and manage your time efficiently. With its sleek, futuristic interface and cutting-edge functionality, TMA is here to revolutionize how you stay organized.
+Welcome to the ultimate tool designed to streamline your tasks and manage your time efficiently. With its sleek, futuristic interface and cutting-edge functionality, TMA is here to revolutionize how you stay organized.
 
 ![Screenshot](./Screenshot%202024-07-19%20174610.png)
 
